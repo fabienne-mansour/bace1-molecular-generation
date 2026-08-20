@@ -41,6 +41,13 @@ All three experiments used the same curated BACE-1 dataset and a common evaluati
 The three experiments followed a common workflow where possible, with model-specific changes introduced when required by the architecture, molecular representation or computational constraints.
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {
+  'primaryColor': '#ffffff',
+  'primaryTextColor': '#000000',
+  'primaryBorderColor': '#555555',
+  'lineColor': '#555555'
+}}}%%
+
 flowchart TD
 
 A["Curated BACE-1 Dataset<br/>(SMILES)"] --> B["Common Data Preparation"]
