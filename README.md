@@ -1,7 +1,7 @@
 # Comparative Evaluation of Pre-trained Molecular Language Models for De Novo Generation of BACE-1 Inhibitor Candidates
 
 This capstone project investigates the adaptation of three pretrained molecular language models MolGPT, ChemGPT-19M and MolGen-large for de novo molecular generation within the chemical space of BACE-1 inhibitors.
-
+ 
 ## Project Overview
 
 Generative molecular language models provide a way to explore chemical space by learning molecular representations and generating new structures. However, successful adaptation to a target-specific dataset does not necessarily guarantee that the resulting molecules will be valid, diverse, novel or chemically useful.
