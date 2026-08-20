@@ -41,14 +41,25 @@ All three experiments used the same curated BACE-1 dataset and a common evaluati
 The three experiments followed a common workflow where possible, with model-specific changes introduced when required by the architecture, molecular representation or computational constraints.
 
 ```mermaid
-flowchart LR
-    A[Curated BACE-1 Dataset] --> B[Model-specific Preprocessing]
-    B --> C[Tokenization]
-    C --> D[Model Adaptation]
-    D --> E[Molecular Generation]
-    E --> F[Chemical Validation]
-    F --> G[Molecular Quality Assessment]
-    G --> H[Cross-model Comparison]
+flowchart TD
+
+A["Curated BACE-1 Dataset<br/>(SMILES)"] --> B["Common Data Preparation"]
+
+B --> C1["MolGPT<br/>SMILES"]
+B --> C2["ChemGPT-19M<br/>SELFIES"]
+B --> C3["MolGen-large<br/>SELFIES"]
+
+C1 --> D1["Full Fine-Tuning"]
+C2 --> D2["Full Fine-Tuning"]
+C3 --> D3["LoRA Adaptation"]
+
+D1 --> E["Molecular Generation"]
+D2 --> E
+D3 --> E
+
+E --> F["Common Evaluation Framework"]
+F --> G["Cross-Model Comparative Analysis"]
+```
 
 ### Experimental Development
 
