@@ -1,6 +1,6 @@
 # Comparative Evaluation of Pre-trained Molecular Language Models for De Novo Generation of BACE-1 Inhibitor Candidates
 
-This capstone project investigates the adaptation of three pretrained molecular language models — **MolGPT, ChemGPT-19M and MolGen-large** — for de novo molecular generation within the chemical space of BACE-1 inhibitors.
+This capstone project investigates the adaptation of three pretrained molecular language models MolGPT, ChemGPT-19M and MolGen-large for de novo molecular generation within the chemical space of BACE-1 inhibitors.
 
 ## Project Overview
 
@@ -8,12 +8,13 @@ Generative molecular language models provide a way to explore chemical space by 
 
 This project compares three pretrained Transformer-based molecular language models with different architectures, molecular representations and model scales. Each model was adapted using a curated dataset of experimentally validated BACE-1 inhibitors and evaluated within a common framework covering training behaviour, molecular generation quality and computational feasibility.
 
-The project therefore investigates not only **which model produced the strongest generation results**, but also **how model architecture, molecular representation, tokenizer compatibility, adaptation strategy and computational constraints influenced downstream behaviour**.
+The project therefore investigates not only which model produced the strongest generation results, but also how model architecture, molecular representation, tokenizer compatibility, adaptation strategy and computational constraints influenced downstream behaviour.
+
 ## Research Question & Objectives
 
 The central question of this project was:
 
-> **How effectively can pretrained molecular language models be adapted to generate novel BACE-1 inhibitor-like molecules under limited computational resources?**
+> How effectively can pretrained molecular language models be adapted to generate novel BACE-1 inhibitor-like molecules under limited computational resources?
 
 To investigate this question, the project aimed to:
 
