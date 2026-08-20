@@ -48,4 +48,48 @@ flowchart LR
     D --> E[Molecular Generation]
     E --> F[Chemical Validation]
     F --> G[Molecular Quality Assessment]
-    G --> H[Cross-model Comparison] 
+    G --> H[Cross-model Comparison]
+
+### Experimental Development
+
+The experimental strategy evolved as model-specific limitations became apparent. MolGPT required sequence-length filtering, ChemGPT-19M revealed tokenizer incompatibility and degraded post-training generation despite improving validation loss, while the size of MolGen-large made LoRA necessary for practical local adaptation.
+
+These findings influenced the final evaluation strategy and showed that comparing molecular language models required more than training loss alone. Generation behaviour, molecular quality, diversity and computational feasibility also needed to be considered.
+
+## Key Results
+
+The three models produced substantially different outcomes after adaptation to the same BACE-1 dataset. For the cross-model comparison, molecular quality metrics were calculated using unique valid molecules to reduce the influence of repeated structures. For MolGPT, this resulted in a mean QED of 0.47 across 85 unique valid molecules, compared with 0.464 when all 87 valid molecules were included.
+
+| Model | Validity (%) | Uniqueness (%) | Novelty (%) | Mean QED | Lipinski Compliance (%) |
+|---|---:|---:|---:|---:|---:|
+| MolGPT | 87.0 | 97.7 | 64.71 | 0.47 | 96.47 |
+| ChemGPT-19M | N/A | N/A | N/A | N/A | N/A |
+| MolGen-large | 100.0 | 7.0 | 100.00 | 0.29 | 100.00 |
+
+ChemGPT-19M generation metrics are reported as unavailable because post-training generation degraded and did not support the same formal molecular evaluation applied to MolGPT and MolGen-large.
+
+Under the investigated conditions, MolGPT provided the strongest overall balance between validity, molecular diversity, novelty and drug-likeness. MolGen-large achieved complete validity and novelty but generated only 7% unique molecules, showing that strong individual metrics did not necessarily correspond to useful overall generation.
+
+<!-- Cross-model generation comparison figure will be added here -->
+
+## What the Experiments Revealed
+
+The three experiments highlighted different strengths and failure modes during target-specific molecular adaptation.
+
+### MolGPT
+
+MolGPT provided the strongest overall balance under the investigated conditions. Full fine-tuning was computationally manageable, and the model retained high uniqueness while generating molecules that moved toward the BACE-1 chemical space.
+
+### ChemGPT-19M
+
+ChemGPT-19M showed improving training and validation loss, but this did not translate into successful free-running molecular generation. Tokenizer incompatibility affecting 31.4% of the BACE-1 dataset also highlighted the importance of checking whether a pretrained molecular representation is fully compatible with the target-specific data before adaptation.
+
+### MolGen-large
+
+LoRA made adaptation of MolGen-large practical within the available computational environment. However, despite 100% validity and novelty, generation showed only 7% uniqueness. Increasing sampling freedom did not recover diversity, showing that high validity alone can hide important limitations in generative behaviour.
+
+## Key Research Insight
+
+> **Successful optimisation does not necessarily translate into successful molecular generation.**
+
+Across the three experiments, training loss, validation loss and molecular validity provided useful information but did not fully describe downstream generation quality. Molecular language models therefore need to be evaluated using complementary measures of validity, uniqueness, novelty, diversity and molecular quality alongside their computational requirements.
