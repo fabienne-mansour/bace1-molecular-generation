@@ -35,3 +35,17 @@ Three pretrained molecular language models were investigated, representing diffe
 | **MolGen-large** | Encoder–decoder Transformer (BART) | SELFIES | LoRA |
 
 All three experiments used the same curated BACE-1 dataset and a common evaluation framework where possible, while allowing model-specific preprocessing, tokenization and adaptation when required. This provided a practical comparison of the models without treating differences in architecture, representation or computational requirements as if they were fully controlled experimental variables.
+
+## Experimental Workflow
+
+The three experiments followed a common workflow where possible, with model-specific changes introduced when required by the architecture, molecular representation or computational constraints.
+
+```mermaid
+flowchart LR
+    A[Curated BACE-1 Dataset] --> B[Model-specific Preprocessing]
+    B --> C[Tokenization]
+    C --> D[Model Adaptation]
+    D --> E[Molecular Generation]
+    E --> F[Chemical Validation]
+    F --> G[Molecular Quality Assessment]
+    G --> H[Cross-model Comparison] 
