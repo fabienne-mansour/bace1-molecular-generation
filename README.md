@@ -179,3 +179,9 @@ The case provides important context for this project. The molecules generated in
 
 - [Nature Medicine: A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis](https://www.nature.com/articles/s41591-025-03743-2)
 - [Phase III clinical trial initiation for rentosertib](https://insilico.com/news/xmjsn4l091-insilico-initiates-phase-iii-clinical-tr)
+
+## Project Notebook
+
+The complete experimental workflow is available in the Jupyter notebook, including data preparation, model inspection, fine-tuning, diagnostic investigations, molecular generation, chemical evaluation and cross-model comparison.
+
+[View the complete project notebook](./bace1_molecular_generation.ipynb)
