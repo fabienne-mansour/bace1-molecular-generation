@@ -10,6 +10,14 @@ This project compares three pretrained Transformer-based molecular language mode
 
 The project therefore investigates not only which model produced the strongest generation results, but also how model architecture, molecular representation, tokenizer compatibility, adaptation strategy and computational constraints influenced downstream behaviour.
 
+### Why BACE-1?
+
+BACE-1 is a key enzyme involved in the production of amyloid-beta peptides and has been extensively investigated as a therapeutic target in Alzheimer's disease. Its role in amyloid processing made BACE-1 inhibition an attractive strategy for reducing amyloid-beta production.
+
+However, translating this biological rationale into successful therapies has proved difficult. Several BACE-1 inhibitors progressed into clinical development, but programmes were discontinued because of limited efficacy or safety concerns. BACE-1 also has physiological functions beyond amyloid precursor protein processing, while selectivity against related proteases such as BACE2 introduces additional challenges for inhibitor development.
+
+BACE-1 therefore represents a scientifically relevant but therapeutically challenging target, making it an interesting case study for evaluating whether generative molecular language models can explore target-specific chemical space.
+
 ## Research Question & Objectives
 
 The central question of this project was:
@@ -212,6 +220,10 @@ The complete experimental workflow is available in the Jupyter notebook, includi
 5. Yoo, S., & Kim, J. (2024). *Adapt-cMolGPT: A Conditional Generative Pre-Trained Transformer with Adapter-Based Fine-Tuning for Target-Specific Molecular Generation.* International Journal of Molecular Sciences, 25(12), 6641.
 
 6. Xu, Z., Ren, F., Wang, P. et al. (2025). *A Generative AI-Discovered TNIK Inhibitor for Idiopathic Pulmonary Fibrosis: A Randomized Phase 2a Trial.* Nature Medicine, 31, 2602–2610.
+
+7. Coimbra, J. R., Resende, R., Custódio, J. B. A., Salvador, J. A. R., & Santos, A. E. (2024). *BACE1 Inhibitors for Alzheimer's Disease: Current Challenges and Future Perspectives.* Journal of Alzheimer's Disease, 101(S1), S53–S78. https://doi.org/10.3233/JAD-240146
+   
+8. Ghosh, A. K. (2024). *BACE1 inhibitor drugs for the treatment of Alzheimer's disease: Lessons learned, challenges to overcome, and future prospects.* Global Health & Medicine, 6(3), 164–168. https://doi.org/10.35772/ghm.2024.01033
 
 ### Clinical Update
 
