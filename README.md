@@ -140,7 +140,6 @@ Future work could extend this project beyond target-specific molecular generatio
 
 Generated molecules could then pass through additional computational screening before experimental investigation, allowing candidates to be prioritised using predicted BACE-1 activity, structure-based interactions, pharmacological properties and synthetic accessibility.
 
-```markdown
 ```mermaid
 flowchart TD
     A[Expanded BACE-1 Dataset]
