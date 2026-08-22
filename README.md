@@ -185,3 +185,16 @@ The case provides important context for this project. The molecules generated in
 The complete experimental workflow is available in the Jupyter notebook, including data preparation, model inspection, fine-tuning, diagnostic investigations, molecular generation, chemical evaluation and cross-model comparison.
 
 [View the complete project notebook](./bace1_molecular_generation.ipynb)
+
+## Tools & Technologies
+
+| Area | Tools |
+|---|---|
+| Programming | Python, Jupyter Notebook |
+| Deep Learning | PyTorch, Hugging Face Transformers |
+| Molecular Informatics | RDKit, SELFIES |
+| Model Adaptation | PEFT, LoRA |
+| Data Analysis | pandas, NumPy |
+| Visualisation | Matplotlib |
+| Model Sources | Hugging Face Hub |
+| Version Control | Git, GitHub |
