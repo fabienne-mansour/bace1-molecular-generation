@@ -141,17 +141,26 @@ Future work could extend this project beyond target-specific molecular generatio
 Generated molecules could then pass through additional computational screening before experimental investigation, allowing candidates to be prioritised using predicted BACE-1 activity, structure-based interactions, pharmacological properties and synthetic accessibility.
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {
+  'primaryColor': '#ffffff',
+  'primaryTextColor': '#000000',
+  'primaryBorderColor': '#555555',
+  'lineColor': '#555555'
+}}}%%
+
 flowchart TD
-    A[Expanded BACE-1 Dataset]
-    B[Target-guided Molecular Generation]
-    C[Validity, Novelty & Diversity]
-    D[BACE-1 Activity Prediction]
-    E[Molecular Docking]
-    F[ADMET & BBB Prediction]
-    G[Synthetic Accessibility]
-    H[Candidate Prioritisation]
-    I[Chemical Synthesis]
-    J[Experimental BACE-1 Validation]
+
+    A["Expanded BACE-1 Dataset"]
+    B["Target-Guided Molecular Generation"]
+    C["Validity, Novelty & Diversity"]
+    D["BACE-1 Activity Prediction"]
+    E["Molecular Docking"]
+    F["ADMET & BBB Prediction"]
+    G["Synthetic Accessibility"]
+    H["Candidate Prioritisation"]
+    I["Chemical Synthesis"]
+    J["Experimental BACE-1 Validation"]
 
     A --> B --> C --> D --> E
     E --> F --> G --> H --> I --> J
+```
