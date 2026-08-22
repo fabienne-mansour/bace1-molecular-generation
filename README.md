@@ -198,3 +198,27 @@ The complete experimental workflow is available in the Jupyter notebook, includi
 | Visualisation | Matplotlib |
 | Model Sources | Hugging Face Hub |
 | Version Control | Git, GitHub |
+
+## References
+
+1. Bagal, V., Aggarwal, R., Vinod, P. K., & Priyakumar, U. D. (2022). *MolGPT: Molecular Generation Using a Transformer-Decoder Model.* Journal of Chemical Information and Modeling, 62(9), 2064–2076.
+
+2. Frey, N. C., Soklaski, R., Axelrod, S., Samsi, S., Gómez-Bombarelli, R., Coley, C. W., & Gadepally, V. (2023). *Neural Scaling of Deep Chemical Models.* Nature Machine Intelligence, 5, 1297–1305.
+
+3. Fang, Y., Zhang, N., Chen, Z., Guo, L., Fan, X., & Chen, H. (2024). *Domain-Agnostic Molecular Generation with Chemical Feedback.* International Conference on Learning Representations (ICLR).
+
+4. Krenn, M. et al. (2020). *SELFIES: A Robust Representation of Semantically Constrained Graphs with an Example Application in Chemistry.* Machine Learning: Science and Technology, 1, 045024.
+
+5. Yoo, S., & Kim, J. (2024). *Adapt-cMolGPT: A Conditional Generative Pre-Trained Transformer with Adapter-Based Fine-Tuning for Target-Specific Molecular Generation.* International Journal of Molecular Sciences, 25(12), 6641.
+
+6. Xu, Z., Ren, F., Wang, P. et al. (2025). *A Generative AI-Discovered TNIK Inhibitor for Idiopathic Pulmonary Fibrosis: A Randomized Phase 2a Trial.* Nature Medicine, 31, 2602–2610.
+
+### Clinical Update
+
+Insilico Medicine. (2026). *Initiation of the Phase III clinical trial of rentosertib for idiopathic pulmonary fibrosis.*
+
+## Disclaimer
+
+This project was developed for educational and research purposes as part of a portfolio in AI and drug discovery. The generated molecules are computational hypotheses and have not been experimentally validated for BACE-1 activity, safety or therapeutic efficacy.
+
+The results should not be interpreted as medical advice or as evidence that any generated molecule represents a viable drug candidate.
