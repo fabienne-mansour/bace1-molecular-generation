@@ -164,3 +164,18 @@ flowchart TD
     A --> B --> C --> D --> E
     E --> F --> G --> H --> I --> J
 ```
+
+## Clinical Perspective
+
+Rentosertib, formerly ISM001-055, provides a real example of how AI-enabled molecular discovery can progress toward clinical investigation. The oral small-molecule TNIK inhibitor was developed for idiopathic pulmonary fibrosis following AI-supported target identification and generative molecular design.
+
+In 2025, a randomised Phase 2a trial involving 71 patients reported generally manageable safety and tolerability and observed the greatest improvement in forced vital capacity at the highest investigated dose. In July 2026, a Phase III clinical trial of rentosertib was initiated, illustrating the extensive translational pathway separating AI-enabled molecular discovery from testing a potential therapy in patients.
+
+The case provides important context for this project. The molecules generated in this capstone represent an early computational stage of such a pathway. Molecular validity, novelty and drug-likeness can help identify structures for further investigation, but they do not establish biological activity, safety or therapeutic efficacy.
+
+> Generative AI does not replace drug discovery; it changes where drug discovery can begin.
+
+### Related Research
+
+- [Nature Medicine: A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis](https://www.nature.com/articles/s41591-025-03743-2)
+- [Phase III clinical trial initiation for rentosertib](https://insilico.com/news/xmjsn4l091-insilico-initiates-phase-iii-clinical-tr)
