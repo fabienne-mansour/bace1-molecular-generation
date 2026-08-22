@@ -111,3 +111,43 @@ LoRA made adaptation of MolGen-large practical within the available computationa
 > **Successful optimisation does not necessarily translate into successful molecular generation.**
 
 Across the three experiments, training loss, validation loss and molecular validity provided useful information but did not fully describe downstream generation quality. Molecular language models therefore need to be evaluated using complementary measures of validity, uniqueness, novelty, diversity and molecular quality alongside their computational requirements.
+
+## Limitations
+
+Several limitations should be considered when interpreting the results of this study.
+
+### Dataset and Chemical Space
+
+The BACE-1 dataset used for fine-tuning was relatively small compared with the scale of the pretrained molecular language models. This may limit coverage of the target-specific chemical space and increase the risk of over-specialisation during adaptation.
+
+### Model Comparison and Adaptation Strategy
+
+The three models differed in architecture, molecular representation and adaptation strategy. MolGPT and ChemGPT-19M were fully fine-tuned, while MolGen-large required LoRA due to computational constraints. Therefore, the study represents a practical comparison of molecular language model adaptation rather than a fully controlled architecture benchmark.
+
+### Representation and Tokenizer Compatibility
+
+MolGPT used SMILES, whereas ChemGPT-19M and MolGen-large used SELFIES. Because these differences were combined with changes in architecture and pretraining, the independent effect of molecular representation could not be determined. In addition, ChemGPT-19M revealed tokenizer compatibility challenges when adapting pretrained models to target-specific data.
+
+### Computational Metrics and Biological Validation
+
+The evaluation focused on computational measures including validity, uniqueness, novelty, drug-likeness and molecular similarity. These metrics provide useful information about generated structures but do not establish BACE-1 inhibitory activity, binding affinity, safety or therapeutic potential.
+
+The generated molecules should therefore be considered computational hypotheses requiring further computational and experimental validation.
+
+## Future Work
+
+Future work could extend this project beyond target-specific molecular generation toward a more integrated BACE-1 discovery workflow. Larger and more diverse activity datasets could support improved adaptation and target-guided generation, while controlled experiments could further investigate molecular representation, tokenizer compatibility and parameter-efficient fine-tuning.
+
+Generated molecules could then pass through additional computational screening before experimental investigation, allowing candidates to be prioritised using predicted BACE-1 activity, structure-based interactions, pharmacological properties and synthetic accessibility.
+
+```mermaid
+flowchart LR
+    A[Expanded BACE-1 Dataset] --> B[Target-guided Molecular Generation]
+    B --> C[Validity, Novelty & Diversity]
+    C --> D[BACE-1 Activity Prediction]
+    D --> E[Molecular Docking]
+    E --> F[ADMET & BBB Prediction]
+    F --> G[Synthetic Accessibility]
+    G --> H[Candidate Prioritisation]
+    H --> I[Chemical Synthesis]
+    I --> J[Experimental BACE-1 Validation]
