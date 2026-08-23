@@ -245,6 +245,6 @@ Insilico Medicine. (2026). *Initiation of the Phase III clinical trial of rentos
 
 ## Disclaimer
 
-This project was developed for educational and research purposes as part of a portfolio in AI and drug discovery. The generated molecules are computational hypotheses and have not been experimentally validated for BACE-1 activity, safety or therapeutic efficacy.
+This project was developed for educational and research purposes as part of an AI and drug discovery portfolio. The generated molecules are computational hypotheses and have not been experimentally validated for BACE-1 activity, safety or therapeutic efficacy.
 
 The results should not be interpreted as medical advice or as evidence that any generated molecule represents a viable drug candidate.
