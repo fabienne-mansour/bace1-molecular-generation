@@ -18,6 +18,12 @@ However, translating this biological rationale into successful therapies has pro
 
 BACE-1 therefore represents a scientifically relevant but therapeutically challenging target, making it an interesting case study for evaluating whether generative molecular language models can explore target-specific chemical space.
 
+### Dataset
+
+The project used the BACE-1 molecular dataset as the starting point for target-specific model adaptation. After preprocessing and activity-based filtering, 691 experimentally validated active BACE-1 inhibitors were retained for the generative modelling experiments.
+
+[View the original BACE-1 dataset](DATASET_LINK)
+
 ## Research Question & Objectives
 
 The central question of this project was:
