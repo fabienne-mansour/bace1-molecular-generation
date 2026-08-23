@@ -20,9 +20,9 @@ BACE-1 therefore represents a scientifically relevant but therapeutically challe
 
 ### Dataset
 
-The project used the BACE-1 molecular dataset as the starting point for target-specific model adaptation. After preprocessing and activity-based filtering, 691 experimentally validated active BACE-1 inhibitors were retained for the generative modelling experiments.
+The project used the BACE-1 dataset distributed through DeepChem as the starting point for target-specific molecular generation. After preprocessing and activity-based filtering, 691 experimentally validated active BACE-1 inhibitors were retained for the generative modelling experiments.
 
-[View the original BACE-1 dataset](DATASET_LINK)
+[View the original BACE-1 dataset](https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/bace.csv)
 
 ## Research Question & Objectives
 
