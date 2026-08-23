@@ -96,7 +96,15 @@ ChemGPT-19M generation metrics are reported as unavailable because post-training
 
 Under the investigated conditions, MolGPT provided the strongest overall balance between validity, molecular diversity, novelty and drug-likeness. MolGen-large achieved complete validity and novelty but generated only 7% unique molecules, showing that strong individual metrics did not necessarily correspond to useful overall generation.
 
-<!-- Cross-model generation comparison figure will be added here -->
+<p align="center">
+  <img src="figures/cross_model_generation_performance.png"
+       alt="Cross-model molecular generation performance"
+       width="850">
+</p>
+
+<p align="center">
+  <em>Cross-model comparison of molecular generation performance following target-specific adaptation.</em>
+</p>
 
 ## What the Experiments Revealed
 
