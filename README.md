@@ -104,7 +104,7 @@ Under the investigated conditions, MolGPT provided the strongest overall balance
 
 <p align="center">
   <em>Cross-model comparison of molecular generation performance following target-specific adaptation.</em>
-</p>
+</p> 
 
 ## What the Experiments Revealed
 
