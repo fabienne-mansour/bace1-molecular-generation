@@ -1,6 +1,6 @@
 # Comparative Evaluation of Pre-trained Molecular Language Models for De Novo Generation of BACE-1 Inhibitor Candidates
 
-This capstone project investigates the adaptation of three pretrained molecular language models MolGPT, ChemGPT-19M and MolGen-large for de novo molecular generation within the chemical space of BACE-1 inhibitors.
+This capstone project investigates the adaptation of three pretrained molecular language models: MolGPT, ChemGPT-19M and MolGen-large for de novo molecular generation within the chemical space of BACE-1 inhibitors.
 
 ## Table of Contents
 
@@ -30,7 +30,7 @@ This project compares three pretrained Transformer-based molecular language mode
 
 The project therefore investigates not only which model produced the strongest generation results, but also how model architecture, molecular representation, tokenizer compatibility, adaptation strategy and computational constraints influenced downstream behaviour.
 
-### Why BACE-1?
+### Why BACE-1? 
 
 BACE-1 is a key enzyme involved in the production of amyloid-beta peptides and has been extensively investigated as a therapeutic target in Alzheimer's disease. Its role in amyloid processing made BACE-1 inhibition an attractive strategy for reducing amyloid-beta production.
 
