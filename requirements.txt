@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+accelerate
+peft
+pandas
+numpy
+matplotlib
+scikit-learn
+rdkit
+selfies
+jupyter
