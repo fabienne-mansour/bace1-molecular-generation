@@ -2,6 +2,8 @@
 
 This capstone project investigates the adaptation of three pretrained molecular language models: MolGPT, ChemGPT-19M and MolGen-large for de novo molecular generation within the chemical space of BACE-1 inhibitors.
 
+**Tools:** Python, PyTorch, Hugging Face Transformers, RDKit, SELFIES, PEFT, LoRA, pandas, NumPy, Matplotlib, Jupyter Notebook.
+
 ## Table of Contents
 
 - [Project Overview](#project-overview)
@@ -244,25 +246,25 @@ The complete experimental workflow is available in the Jupyter notebook, includi
 
 ## References
 
-1. Bagal, V., Aggarwal, R., Vinod, P. K., & Priyakumar, U. D. (2022). *MolGPT: Molecular Generation Using a Transformer-Decoder Model.* Journal of Chemical Information and Modeling, 62(9), 2064–2076.
+1. Bagal, V., Aggarwal, R., Vinod, P. K., & Priyakumar, U. D. (2022). [*MolGPT: Molecular Generation Using a Transformer-Decoder Model.*](https://doi.org/10.1021/acs.jcim.1c00600) Journal of Chemical Information and Modeling, 62(9), 2064–2076.
 
-2. Frey, N. C., Soklaski, R., Axelrod, S., Samsi, S., Gómez-Bombarelli, R., Coley, C. W., & Gadepally, V. (2023). *Neural Scaling of Deep Chemical Models.* Nature Machine Intelligence, 5, 1297–1305.
+2. Frey, N. C., Soklaski, R., Axelrod, S., Samsi, S., Gómez-Bombarelli, R., Coley, C. W., & Gadepally, V. (2023). [*Neural Scaling of Deep Chemical Models.*](https://doi.org/10.1038/s42256-023-00740-3) Nature Machine Intelligence, 5, 1297–1305.
 
-3. Fang, Y., Zhang, N., Chen, Z., Guo, L., Fan, X., & Chen, H. (2024). *Domain-Agnostic Molecular Generation with Chemical Feedback.* International Conference on Learning Representations (ICLR).
+3. Fang, Y., Zhang, N., Chen, Z., Guo, L., Fan, X., & Chen, H. (2024). [*Domain-Agnostic Molecular Generation with Chemical Feedback.*](https://proceedings.iclr.cc/paper_files/paper/2024/hash/ed7dd1e32cf9b0abf664bf0e891527e5-Abstract-Conference.html) International Conference on Learning Representations (ICLR).
 
-4. Krenn, M. et al. (2020). *SELFIES: A Robust Representation of Semantically Constrained Graphs with an Example Application in Chemistry.* Machine Learning: Science and Technology, 1, 045024.
+4. Krenn, M., Häse, F., Nigam, A. K., Friederich, P., & Aspuru-Guzik, A. (2020). [*Self-referencing embedded strings (SELFIES): A 100% robust molecular string representation.*](https://doi.org/10.1088/2632-2153/aba947) Machine Learning: Science and Technology, 1(4), 045024.
 
-5. Yoo, S., & Kim, J. (2024). *Adapt-cMolGPT: A Conditional Generative Pre-Trained Transformer with Adapter-Based Fine-Tuning for Target-Specific Molecular Generation.* International Journal of Molecular Sciences, 25(12), 6641.
+5. Yoo, S., & Kim, J. (2024). [*Adapt-cMolGPT: A Conditional Generative Pre-Trained Transformer with Adapter-Based Fine-Tuning for Target-Specific Molecular Generation.*](https://doi.org/10.3390/ijms25126641) International Journal of Molecular Sciences, 25(12), 6641.
 
-6. Xu, Z., Ren, F., Wang, P. et al. (2025). *A Generative AI-Discovered TNIK Inhibitor for Idiopathic Pulmonary Fibrosis: A Randomized Phase 2a Trial.* Nature Medicine, 31, 2602–2610.
+6. Xu, Z., Ren, F., Wang, P. et al. (2025). [*A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial.*](https://doi.org/10.1038/s41591-025-03743-2) Nature Medicine, 31, 2602–2610.
 
-7. Coimbra, J. R., Resende, R., Custódio, J. B. A., Salvador, J. A. R., & Santos, A. E. (2024). *BACE1 Inhibitors for Alzheimer's Disease: Current Challenges and Future Perspectives.* Journal of Alzheimer's Disease, 101(S1), S53–S78. https://doi.org/10.3233/JAD-240146
-   
-8. Ghosh, A. K. (2024). *BACE1 inhibitor drugs for the treatment of Alzheimer's disease: Lessons learned, challenges to overcome, and future prospects.* Global Health & Medicine, 6(3), 164–168. https://doi.org/10.35772/ghm.2024.01033
+7. Coimbra, J. R., Resende, R., Custódio, J. B. A., Salvador, J. A. R., & Santos, A. E. (2024). [*BACE1 Inhibitors for Alzheimer's Disease: Current Challenges and Future Perspectives.*](https://doi.org/10.3233/JAD-240146) Journal of Alzheimer's Disease, 101(S1), S53–S78.
+
+8. Ghosh, A. K. (2024). [*BACE1 inhibitor drugs for the treatment of Alzheimer's disease: Lessons learned, challenges to overcome, and future prospects.*](https://doi.org/10.35772/ghm.2024.01033) Global Health & Medicine, 6(3), 164–168.
 
 ### Clinical Update
 
-Insilico Medicine. (2026). *Initiation of the Phase III clinical trial of rentosertib for idiopathic pulmonary fibrosis.*
+Insilico Medicine. (2026). [*Insilico Initiates Phase III Clinical Trial for Rentosertib, Its AI-Empowered TNIK Inhibitor for Idiopathic Pulmonary Fibrosis.*](https://insilico.com/news/xmjsn4l091-insilico-initiates-phase-iii-clinical-tr)
 
 ## Disclaimer
 
