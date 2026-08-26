@@ -138,7 +138,7 @@ The three experiments highlighted different strengths and failure modes during t
 
 ### MolGPT
 
-MolGPT provided the strongest overall balance under the investigated conditions. Full fine-tuning was computationally manageable, and the model retained high uniqueness while generating molecules that moved toward the BACE-1 chemical space.
+MolGPT provided the strongest overall balance under the investigated conditions. Full fine-tuning was computationally manageable, and the model retained high uniqueness while generating molecules consistent with the target-specific chemical space explored in this study. 
 
 ### ChemGPT-19M
 
@@ -206,6 +206,7 @@ flowchart TD
     A --> B --> C --> D --> E
     E --> F --> G --> H --> I --> J
 ```
+This future pipeline would move the project from generating molecular hypotheses toward progressively evaluating which structures may justify further experimental investigation.
 
 ## Clinical Perspective
 
