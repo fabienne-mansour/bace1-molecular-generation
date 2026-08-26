@@ -258,7 +258,7 @@ The complete experimental workflow is available in the Jupyter notebook, includi
 
 6. Xu, Z., Ren, F., Wang, P. et al. (2025). [*A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial.*](https://doi.org/10.1038/s41591-025-03743-2) Nature Medicine, 31, 2602–2610.
 
-7. Coimbra, J. R., Resende, R., Custódio, J. B. A., Salvador, J. A. R., & Santos, A. E. (2024). [*BACE1 Inhibitors for Alzheimer's Disease: Current Challenges and Future Perspectives.*](https://pubmed.ncbi.nlm.nih.gov/38934314/) Journal of Alzheimer's Disease, 101(S1), S53–S78. 
+7. Coimbra, J. R., Resende, R., Custódio, J. B. A., Salvador, J. A. R., & Santos, A. E. (2024). [*BACE1 Inhibitors for Alzheimer's Disease: Current Challenges and Future Perspectives.*](https://pubmed.ncbi.nlm.nih.gov/38943390/) Journal of Alzheimer's Disease, 101(S1), S53–S78. 
 
 8. Ghosh, A. K. (2024). [*BACE1 inhibitor drugs for the treatment of Alzheimer's disease: Lessons learned, challenges to overcome, and future prospects.*](https://doi.org/10.35772/ghm.2024.01033) Global Health & Medicine, 6(3), 164–168.
 
