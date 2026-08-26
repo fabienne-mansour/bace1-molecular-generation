@@ -32,7 +32,7 @@ This project compares three pretrained Transformer-based molecular language mode
 
 The project therefore investigates not only which model produced the strongest generation results, but also how model architecture, molecular representation, tokenizer compatibility, adaptation strategy and computational constraints influenced downstream behaviour.
 
-### Why BACE-1? 
+### Why BACE-1?
 
 BACE-1 is a key enzyme involved in the production of amyloid-beta peptides and has been extensively investigated as a therapeutic target in Alzheimer's disease. Its role in amyloid processing made BACE-1 inhibition an attractive strategy for reducing amyloid-beta production.
 
@@ -140,7 +140,7 @@ The three experiments highlighted different strengths and failure modes during t
 
 ### MolGPT
 
-MolGPT provided the strongest overall balance under the investigated conditions. Full fine-tuning was computationally manageable, and the model retained high uniqueness while generating molecules consistent with the target-specific chemical space explored in this study. 
+MolGPT provided the strongest overall balance under the investigated conditions. Full fine-tuning was computationally manageable, and the model retained high uniqueness while generating molecules consistent with the target-specific chemical space explored in this study.
 
 ### ChemGPT-19M
 
