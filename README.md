@@ -271,3 +271,9 @@ Insilico Medicine. (2026). [*Insilico Initiates Phase III Clinical Trial for Ren
 This project was developed for educational and research purposes as part of an AI and drug discovery portfolio. The generated molecules are computational hypotheses and have not been experimentally validated for BACE-1 activity, safety or therapeutic efficacy.
 
 The results should not be interpreted as medical advice or as evidence that any generated molecule represents a viable drug candidate.
+
+## Copyright
+
+© 2026 Fabienne Mansour. All rights reserved.
+
+This repository is shared publicly for portfolio, educational, and research demonstration purposes. No permission is granted to reproduce, redistribute, or create derivative works from the code, notebooks, figures, or written content without prior permission.
