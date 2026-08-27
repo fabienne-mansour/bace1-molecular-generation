@@ -276,4 +276,4 @@ The results should not be interpreted as medical advice or as evidence that any 
 
 © 2026 Fabienne Mansour. All rights reserved.
 
-This repository is shared publicly for portfolio, educational, and research demonstration purposes. No permission is granted to reproduce, redistribute, or create derivative works from the code, notebooks, figures, or written content without prior permission.
+This repository is shared publicly for portfolio, educational and research demonstration purposes. No permission is granted to reproduce, redistribute, or create derivative works from the code, notebooks, figures, or written content without prior permission.
