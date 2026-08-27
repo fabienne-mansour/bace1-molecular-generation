@@ -28,7 +28,7 @@ This capstone project investigates the adaptation of three pretrained molecular 
 
 Generative molecular language models provide a way to explore chemical space by learning molecular representations and generating new structures. However, successful adaptation to a target-specific dataset does not necessarily guarantee that the resulting molecules will be valid, diverse, novel or chemically useful.
 
-This project compares three pretrained Transformer-based molecular language models with different architectures, molecular representations and model scales. Each model was adapted using a curated dataset of experimentally validated BACE-1 inhibitors and evaluated within a common framework covering training behaviour, molecular generation quality and computational feasibility.
+This project compares three pretrained Transformer-based molecular language models with different architectures, molecular representations and model scales. Each model was adapted using a curated dataset of experimentally active BACE-1 compounds and evaluated within a common framework covering training behaviour, molecular generation quality and computational feasibility.
 
 The project therefore investigates not only which model produced the strongest generation results, but also how model architecture, molecular representation, tokenizer compatibility, adaptation strategy and computational constraints influenced downstream behaviour.
 
