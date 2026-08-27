@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or reference this project, please cite it as below."
+title: "Comparative Evaluation of Pre-trained Molecular Language Models for De Novo Generation of BACE-1 Inhibitor Candidates"
+authors:
+  - family-names: "Mansour"
+    given-names: "Fabienne"
+type: software
+repository-code: "https://github.com/fabienne-mansour/bace1-molecular-generation"
+keywords:
+  - BACE-1
+  - molecular generation
+  - generative AI
+  - molecular language models
+  - drug discovery
+  - cheminformatics
+  - transformers
+  - LoRA
+  - RDKit
