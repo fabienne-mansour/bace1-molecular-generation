@@ -231,6 +231,22 @@ The complete experimental workflow is available in the Jupyter notebook, includi
 
 [View the complete project notebook](./bace1_molecular_generation.ipynb)
 
+### Environment and Reproducibility
+
+The project was developed in Python using PyTorch,Hugging Face Transformers, RDKit and related libraries.
+
+To install the listed dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+The Jupyter notebook contains the complete experimental workflow. The BACE-1 dataset is loaded from the publicly available DeepChem source described above, and pretrained models are downloaded from Hugging Face.
+
+Full reproduction of the fine-tuning experiments requires additional computational resources and compatible dependency versions. Trained model checkpoints are not included in this repository.
+
+The notebook documents the original experimental results and methodological limitation. 
+
 ## Tools & Technologies
 
 | Area | Tools |
