@@ -231,7 +231,7 @@ The complete experimental workflow is available in the Jupyter notebook, includi
 
 [View the complete project notebook](./bace1_molecular_generation.ipynb)
 
-### Environment and Reproducibility
+## Environment and Reproducibility
 
 The project was developed in Python using PyTorch,Hugging Face Transformers, RDKit and related libraries.
 
