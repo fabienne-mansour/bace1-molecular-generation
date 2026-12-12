@@ -216,3 +216,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated model checkpoints and saved models
+molgpt_bace_checkpoints/
+chemgpt_bace_checkpoints/
+molgen_bace_lora_checkpoints/
+MolGPT_BACE_best/
+ChemGPT_BACE_best/
+MolGen_BACE_LoRA/
+
+# Generated molecule output
+MolGen_BACE_LoRA_generated.csv
