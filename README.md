@@ -233,7 +233,7 @@ The complete experimental workflow is available in the Jupyter notebook, includi
 
 ## Environment and Reproducibility
 
-The project was developed in Python using PyTorch,Hugging Face Transformers, RDKit and related libraries.
+The project was developed in Python using PyTorch, Hugging Face Transformers, RDKit and related libraries.
 
 To install the listed dependencies:
 
@@ -245,7 +245,7 @@ The Jupyter notebook contains the complete experimental workflow. The BACE-1 dat
 
 Full reproduction of the fine-tuning experiments requires additional computational resources and compatible dependency versions. Trained model checkpoints are not included in this repository.
 
-The notebook documents the original experimental results and methodological limitation. 
+The notebook documents the original experimental results and methodological limitations. 
 
 ## Tools & Technologies
 
