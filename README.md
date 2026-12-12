@@ -64,11 +64,11 @@ To investigate this question, the project aimed to:
 
 Three pretrained molecular language models were investigated, representing different combinations of architecture, molecular representation and adaptation strategy.
 
-| Model | Architecture | Representation | Adaptation |
-|---|---|---|---|
-| **MolGPT** | Decoder-only Transformer (GPT-2) | SMILES | Full fine-tuning |
-| **ChemGPT-19M** | Decoder-only Transformer (GPT-Neo) | SELFIES | Full fine-tuning |
-| **MolGen-large** | Encoder–decoder Transformer (BART) | SELFIES | LoRA |
+| **Model** | **Architecture** | **Representation** | **Adaptation** |
+| --- | --- | --- | --- |
+| **[MolGPT](https://huggingface.co/jonghyunlee/MolGPT_pretrained-by-ZINC15)** | Decoder-only Transformer (GPT-2) | SMILES | Full fine-tuning |
+| **[ChemGPT-19M](https://huggingface.co/ncfrey/ChemGPT-19M)** | Decoder-only Transformer (GPT-Neo) | SELFIES | Full fine-tuning |
+| **[MolGen-large](https://huggingface.co/zjunlp/MolGen-large)** | Encoder–decoder Transformer (BART) | SELFIES | LoRA |
 
 All three experiments used the same curated BACE-1 dataset and a common evaluation framework where possible, while allowing model-specific preprocessing, tokenization and adaptation when required. This provided a practical comparison of the models without treating differences in architecture, representation or computational requirements as if they were fully controlled experimental variables.
 
